@@ -224,7 +224,7 @@ function generalInstructions(day) {
 					
 					<p><b>Do you want to know more?</b><br/>
 					If you have any questions or require further information, please get in touch with the experimenter through the messaging system on this website. 
-					The Main researcher responsible for the study is Marc Guitart-Masip, Ph.D., at the Aging Research Centre at Karolinska Institutet in Sweden.</p>
+					The Main researcher responsible for the study is Marc Guitart-Masip, Ph.D., at the Centre for Psychiatry Research at Karolinska Institutet in Sweden.</p>
 					
 					<p><b><br/>Consent to participate in the study</b> <br/> 
 					I have received written information about the study. I may keep the written information by right-clicking and selecting to print the current screen. <br/> <br/>
