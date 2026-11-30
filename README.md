@@ -67,7 +67,21 @@ The battery was hosted on Pavlovia.org (Pavlovia; Open Science Tools, Nottingham
 
 ``jsPsych.data.get()``
 
-in the browser console (see https://www.jspsych.org/latest/reference/jspsych-data/)
+in the browser console (see https://www.jspsych.org/latest/reference/jspsych-data/).
+
+## Checklist for longitudinal testing using Pavlovia
+
+- Pavlovia init is not commented out (in index.html)
+-- Uncommenting cause issues running it locally.
+- Tasks are not commented out (in respective dayN.js)
+- Enough Pavlovia credits are assigned (on Pavlovia)
+-- Make sure to top-up more than the target number of participants as the ones that started and later dropped out may still have reserved credits
+- If testing GNG day 1 or 2; ensure that their ID and rune set are recorded.
+-- This is not automatically done. You can get their subjID and rune_set by running respective script to analyse GNG data. You can then hardcode the subjID and the rune_set from previous session(s) in the */go-nogo-robotTask-positive/js/pgng-experiment.js* in the variable *subjIDToRuneSet*.
+- All variables are set back to their original values (for instance SKIP_TRAINING = false in effort)
+- All changes are pushed to Pavlovia
+-- Make sure to push your local changes
+
 
 ## Reproducing/analysing data
 
